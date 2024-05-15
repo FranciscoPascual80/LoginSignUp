@@ -1,0 +1,147 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:paddingStart="16dp"
+    android:paddingEnd="16dp"
+    android:background="@color/black"
+    android:orientation="vertical">
+
+
+    <TextView
+        android:id="@+id/cabecera_sign_up"
+        android:layout_width="match_parent"
+        android:layout_height="41dp"
+        android:background="@color/black"
+        android:gravity="center_horizontal|center_vertical"
+        android:text="Nueva cuenta"
+        android:textColor="@color/white"
+        android:textSize="20sp" />
+
+    <ImageView
+        android:id="@+id/imageView2"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:src="@drawable/roads_negro"
+        android:layout_marginBottom="20dp"/>
+
+    <TextView
+        android:id="@+id/textView13"
+        android:layout_width="match_parent"
+        android:layout_height="2dp"
+        android:backgroundTint="@color/verde_kucoin"
+        android:background="@color/verde_kucoin"
+        android:text="" />
+
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical" >
+
+
+            <TextView
+                android:id="@+id/correo"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_margin="20dp"
+                android:text="Introduzca correo electrónico:"
+                android:textColor="@color/white"
+                android:textSize="16sp" />
+
+            <EditText
+                android:id="@+id/emailEditText"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="20dp"
+                android:layout_marginRight="20dp"
+                android:background="@drawable/edit_text_border"
+                android:paddingHorizontal="20dp"
+                android:textColor="@color/white"
+                android:ems="10"
+                android:inputType="text"
+                android:minHeight="48dp"
+                android:hint="ejemplo@correo.com"
+                android:textColorHint="@color/gris_claro"/>
+
+            <TextView
+                android:id="@+id/textView10"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_margin="20dp"
+                android:text="Introduzca contraseña:"
+                android:textColor="@color/white"
+                android:textSize="16sp" />
+
+            <EditText
+                android:id="@+id/passwordEditText"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="20dp"
+                android:layout_marginRight="20dp"
+                android:paddingHorizontal="20dp"
+                android:textColor="@color/white"
+                android:background="@drawable/edit_text_border"
+                android:ems="10"
+                android:inputType="text|textPassword"
+                android:minHeight="48dp"
+                android:hint="Contraseña"
+                android:textColorHint="@color/gris_claro"/>
+
+            <TextView
+                android:id="@+id/textView11"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_margin="20dp"
+                android:text="Introduzca la contraseña de nuevo:"
+                android:textColor="@color/white"
+                android:textSize="16sp" />
+            <EditText
+                android:id="@+id/confirmPasswordEditText"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="20dp"
+                android:layout_marginRight="20dp"
+                android:background="@drawable/edit_text_border"
+                android:paddingHorizontal="20dp"
+                android:textColor="@color/white"
+                android:ems="10"
+                android:inputType="text|textPassword"
+                android:minHeight="48dp"
+                android:hint="Contraseña"
+                android:textColorHint="@color/gris_claro"/>
+
+            <Button
+                android:id="@+id/registerButton"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center_horizontal"
+                android:layout_marginTop="40dp"
+                android:layout_marginBottom="20dp"
+                android:layout_marginRight="40dp"
+                android:layout_marginLeft="40dp"
+                android:textColor="@color/black"
+                android:backgroundTint="@color/amarillo_huevo"
+                android:text="Convertirse en Roader" />
+
+            <TextView
+                android:id="@+id/loginTextView"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:text="¿Ya eres Roader?"
+                android:textAlignment="center"
+                android:textColor="@color/verde_kucoin"
+                android:textSize="16sp"/>
+        </LinearLayout>
+    </ScrollView>
+
+
+
+</LinearLayout>

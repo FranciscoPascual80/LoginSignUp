@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center_horizontal"
+    android:background="@color/black">
+
+    <TextView
+        android:id="@+id/cabecera_login"
+        android:layout_width="match_parent"
+        android:layout_height="41dp"
+        android:gravity="center_horizontal|center_vertical"
+        android:text="Recover"
+        android:textColor="@color/white"
+        android:textSize="20sp" />
+
+    <ImageView
+        android:id="@+id/imageView"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:src="@drawable/roads_negro"
+        android:layout_marginBottom="10dp"/>
+
+    <TextView
+        android:id="@+id/textView13"
+        android:layout_width="match_parent"
+        android:layout_height="2dp"
+        android:backgroundTint="@color/verde_kucoin"
+        android:background="@color/verde_kucoin"
+        android:text="TextView" />
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical" >
+
+            <TextView
+                android:id="@+id/password_olvidado"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_margin="20dp"
+                android:gravity="center"
+                android:paddingTop="20dp"
+                android:text="¿Has olvidado tu contraseña?"
+                android:textColor="@color/verde_kucoin"
+                android:textSize="18sp" />
+
+            <TextView
+                android:id="@+id/solucion"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:text="¡Lo solucionamos en un momento!"
+                android:textColor="@color/verde_kucoin"
+                android:textSize="18sp" />
+
+
+            <TextView
+                android:id="@+id/textView17"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_margin="20dp"
+                android:gravity="center"
+                android:text="Introduce la dirección de correo que diste de alta y te enviaremos un mensaje."
+                android:textColor="@color/white"
+                android:textSize="14sp" />
+
+
+            <TextView
+                android:id="@+id/textView"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="20dp"
+                android:layout_marginTop="20dp"
+                android:text="Dirección de correo"
+                android:textColor="@color/white" />
+
+            <EditText
+                android:id="@+id/direccion_correo"
+                style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="20dp"
+                android:layout_marginRight="20dp"
+                android:background="@drawable/edit_text_border"
+                android:ems="10"
+                android:hint="ejemplo@correo.com"
+                android:inputType="text"
+                android:minHeight="48dp"
+                android:paddingHorizontal="20dp"
+                android:textColor="@color/white"
+                android:textColorHint="@color/gris_claro" />
+
+            <Button
+                android:id="@+id/recuperar"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center_horizontal"
+                android:layout_marginLeft="40dp"
+                android:layout_marginTop="40dp"
+                android:layout_marginRight="40dp"
+                android:layout_marginBottom="20dp"
+                android:backgroundTint="@color/amarillo_huevo"
+                android:text="Recuperar contraseña"
+                android:textColor="@color/black"
+                android:textSize="19dp" />
+
+
+        </LinearLayout>
+    </ScrollView>
+
+</LinearLayout>

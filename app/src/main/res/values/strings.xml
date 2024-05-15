@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">LoginSignUp</string>
+    <string name="hint_correo">ejemplo@correo.com</string>
+    <string name="hint_password">Contraseña</string>
+    <string name="hint_nombre">Nombre</string>
+    <string name="hint_direccion">Dirección</string>
+    <string name="hint_poblacion">Población</string>
+    <string name="hint_telefono">+34 123456789</string>
+    <string name="hint_codigo_postal">00000</string>
+    <string name="hint_hora">Seleccione hora</string>
+    <string name="boton_guardar">Guardar registro</string>
+    <string name="info_neutrino">Neutrino Labs.</string>
+    <string name="info_anyo_produccion">2024</string>
+</resources>

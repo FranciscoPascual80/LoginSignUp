@@ -1,0 +1,137 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/black"
+    android:orientation="vertical">
+
+    <TextView
+        android:id="@+id/textView8"
+        android:layout_width="match_parent"
+        android:layout_height="41dp"
+        android:background="@color/black"
+        android:gravity="center_horizontal|center_vertical"
+        android:text="Nuevo registro"
+        android:textColor="@color/white"
+        android:textSize="20sp" />
+
+    <ImageView
+        android:id="@+id/imageView3"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:src="@drawable/roads_guiones_negro"
+        android:layout_marginBottom="10dp"/>
+
+    <TextView
+        android:id="@+id/emailUsuario2"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:textAlignment="center"
+        android:textColor="@color/gris_claro"
+        android:layout_marginBottom="10dp"/>
+
+    <TextView
+        android:id="@+id/textView13"
+        android:layout_width="match_parent"
+        android:layout_height="2dp"
+        android:backgroundTint="@color/verde_kucoin"
+        android:background="@color/verde_kucoin"
+        android:text="TextView" />
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/contenedor_datos"
+        android:layout_width="match_parent"
+        android:layout_height="590dp"
+        android:layout_marginBottom="5dp"
+        app:layout_constraintBottom_toTopOf="@id/layout_botones">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:layout_gravity="center"
+            android:gravity="top"
+            android:orientation="vertical"
+            app:layout_constraintBottom_toBottomOf="parent"
+            tools:layout_editor_absoluteX="0dp">
+
+            <ScrollView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content">
+
+
+                <androidx.recyclerview.widget.RecyclerView
+                    android:id="@+id/lista_clientes"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content" />
+            </ScrollView>
+
+
+        </LinearLayout>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <TextView
+            android:id="@+id/linea_verde"
+            android:layout_width="match_parent"
+            android:layout_height="2dp"
+            android:background="@color/verde_kucoin"
+            android:backgroundTint="@color/verde_kucoin"
+            android:text="TextView" />
+
+        <LinearLayout
+            android:id="@+id/layout_botones"
+            android:layout_width="match_parent"
+            android:layout_height="100dp"
+            android:orientation="horizontal">
+
+
+            <ImageButton
+                android:id="@+id/imageButton5"
+                android:layout_width="wrap_content"
+                android:layout_height="50dp"
+                android:layout_gravity="center_vertical"
+                android:layout_weight="1"
+                android:onClick="startMenu"
+                android:adjustViewBounds="true"
+                android:background="@color/black"
+                android:scaleType="centerInside"
+                app:srcCompat="@drawable/return_button_32" />
+
+            <ImageButton
+                android:id="@+id/btnGuardarSeleccionados"
+                android:layout_width="wrap_content"
+                android:layout_height="100dp"
+                android:layout_weight="1"
+                android:onClick="googleMaps"
+                android:adjustViewBounds="true"
+                android:layout_gravity="center_vertical"
+                android:background="@color/black"
+                android:scaleType="fitCenter"
+                app:srcCompat="@drawable/start_button" />
+
+            <ImageButton
+                android:id="@+id/btnEditarCliente"
+                android:layout_width="wrap_content"
+                android:layout_height="50dp"
+                android:layout_weight="1"
+                android:layout_gravity="center_vertical"
+                android:adjustViewBounds="true"
+                android:background="@color/black"
+                android:scaleType="centerInside"
+                app:srcCompat="@drawable/edit_user_32" />
+        </LinearLayout>
+
+
+
+    </LinearLayout>
+
+
+</LinearLayout>

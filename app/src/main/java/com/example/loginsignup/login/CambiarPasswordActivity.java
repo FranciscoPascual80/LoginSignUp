@@ -20,7 +20,7 @@ public class CambiarPasswordActivity extends AppCompatActivity {
     private EditText editTextNewPassword;
     private EditText editTextConfirmPassword;
     private Button buttonChangePassword;
-
+    private ImageButton buttonExit;
     private String userEmail;
     String password = " ";
     String newPassword = " ";
@@ -30,11 +30,6 @@ public class CambiarPasswordActivity extends AppCompatActivity {
     @Override
     protected void onCreate(@Nullable Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
-
-//        Intent intent = getIntent();
-//        userEmail = intent.getStringExtra("cadena_texto");
-//        TextView textViewid = findViewById(R.id.emailUsuario);
-//        textViewid.setText(userEmail);
 
         DbHelper dbHelper = new DbHelper(this);
         setContentView(R.layout.activity_cambiar_password);
@@ -58,6 +53,7 @@ public class CambiarPasswordActivity extends AppCompatActivity {
         editTextNewPassword = findViewById(R.id.new_password);
         editTextConfirmPassword = findViewById(R.id.confirm_password);
         buttonChangePassword = findViewById(R.id.change_password);
+        buttonExit = findViewById(R.id.exit_button);
 
         buttonChangePassword.setOnClickListener(new View.OnClickListener() {
             @Override
@@ -84,7 +80,12 @@ public class CambiarPasswordActivity extends AppCompatActivity {
             }
         });
 
-
+        buttonExit.setOnClickListener(new View.OnClickListener() {
+            @Override
+            public void onClick(View v) {
+                finish();
+            }
+        });
 
 
     }
@@ -97,8 +98,5 @@ public class CambiarPasswordActivity extends AppCompatActivity {
         return !password.isEmpty()
                 && !newPassword.isEmpty()
                 && !confirmPassword.isEmpty();
-    }
-    private void startMenu() {
-        finish();
     }
 }

@@ -40,19 +40,20 @@ public class SignupActivity extends AppCompatActivity {
                 String confirmPassword = editTextConfirmPassword.getText().toString();
 
                 if (!email.isEmpty() && !password.isEmpty() && !confirmPassword.isEmpty()) {
-                    if(email.indexOf('@') != -1 && email.indexOf('.') != -1){
+                    if (email.indexOf('@') != -1 && email.indexOf('.') != -1) {
                         if (password.equals(confirmPassword)) {
                             if (!dbHelper.checkEmail(email)) {
                                 dbHelper.insertData(email, password);
                                 dbHelper.setNewUserEmail(email);
                                 Toast.makeText(SignupActivity.this, "Signup Successfully!!", Toast.LENGTH_SHORT).show();
                             } else {
-                                Toast.makeText(SignupActivity.this, "User already exist! Please login.", Toast.LENGTH_SHORT).show();
+                                Toast.makeText(SignupActivity.this, "User already exists! Please login.", Toast.LENGTH_SHORT).show();
                             }
                         } else {
-                        } Toast.makeText(SignupActivity.this, "The passwords don't match.", Toast.LENGTH_SHORT).show();
+                            Toast.makeText(SignupActivity.this, "The passwords don't match.", Toast.LENGTH_SHORT).show();
+                        }
                     } else {
-                            Toast.makeText(SignupActivity.this, "An email address must be introduced.", Toast.LENGTH_SHORT).show();
+                        Toast.makeText(SignupActivity.this, "An email address must be introduced.", Toast.LENGTH_SHORT).show();
                     }
                 } else {
                     Toast.makeText(SignupActivity.this, "Please, fill all fields.", Toast.LENGTH_SHORT).show();
